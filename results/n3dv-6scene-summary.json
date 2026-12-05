@@ -1,0 +1,237 @@
+{
+  "dataset": "N3DV",
+  "scene_count": 6,
+  "frames_per_scene": 300,
+  "total_frames": 1800,
+  "paper_table1_ifvc": {
+    "PSNR": 32.32,
+    "Storage_MB": 0.09,
+    "Train_mins": 0.22,
+    "Render_FPS": 126
+  },
+  "reproduced_6scene_mean": {
+    "PSNR": 31.605155474344887,
+    "SSIM": 0.9474806973006991,
+    "LPIPS": 0.13475666259311966,
+    "logged_size_MiB": 0.09189166666666666,
+    "bitstream_file_bytes": 46661.11611111111,
+    "steady_enc_s": 0.3780333333333334,
+    "steady_dec_s": 0.3630166666666666,
+    "steady_train_mins_all6": 0.47174999999999995,
+    "steady_fps_all6": 80.78833333333334,
+    "steady_train_mins_solo2": 0.20274999999999999,
+    "steady_fps_solo2": 119.745
+  },
+  "scenes": [
+    {
+      "scene": "flame_steak",
+      "archive": "flame-steak-300.tgz",
+      "sha256": "96c673a208eb3959a6a4b479ba0c7783ef2e2ac05929ac6e34c5dae37461c9a8",
+      "size_bytes": 26447229,
+      "frames": 300,
+      "results_json_count": 300,
+      "run_mode": "solo",
+      "all": {
+        "PSNR": 32.20244645436605,
+        "SSIM": 0.9568401994307836,
+        "LPIPS": 0.1269020263850689,
+        "logged_size_MiB": 0.09027233333333333,
+        "bitstream_file_bytes": 44383.92
+      },
+      "I": {
+        "PSNR": 31.83740997314453,
+        "SSIM": 0.9580766558647156,
+        "LPIPS": 0.1216760203242302,
+        "logged_size_MiB": 1.8913,
+        "bitstream_file_bytes": 2425232
+      },
+      "P": {
+        "PSNR": 32.20366731216278,
+        "SSIM": 0.9568360641249845,
+        "LPIPS": 0.12691950466620883,
+        "logged_size_MiB": 0.08424882943143813,
+        "bitstream_file_bytes": 36421.217391304344
+      },
+      "steady_enc_s": 0.2794,
+      "steady_dec_s": 0.2745,
+      "steady_train_s": 11.74,
+      "steady_train_mins": 0.1957,
+      "steady_fps": 131.01
+    },
+    {
+      "scene": "coffee_martini",
+      "archive": "coffee-martini-300.tgz",
+      "sha256": "bba397fe765ea633f6ac748c3e8a22c0015586ec00d66a132898ed422bdb67fd",
+      "size_bytes": 20769496,
+      "frames": 300,
+      "results_json_count": 300,
+      "run_mode": "solo",
+      "all": {
+        "PSNR": 27.957721945444742,
+        "SSIM": 0.9196815347671509,
+        "LPIPS": 0.14784338394800822,
+        "logged_size_MiB": 0.09854366666666667,
+        "bitstream_file_bytes": 54226.21333333333
+      },
+      "I": {
+        "PSNR": 27.695362091064453,
+        "SSIM": 0.9144145846366882,
+        "LPIPS": 0.1483490765094757,
+        "logged_size_MiB": 3.4199,
+        "bitstream_file_bytes": 4378966
+      },
+      "P": {
+        "PSNR": 27.958599403151702,
+        "SSIM": 0.9196991499849785,
+        "LPIPS": 0.14784169266853842,
+        "logged_size_MiB": 0.08743545150501672,
+        "bitstream_file_bytes": 39762.20066889632
+      },
+      "steady_enc_s": 0.3325,
+      "steady_dec_s": 0.2985,
+      "steady_train_s": 12.59,
+      "steady_train_mins": 0.2098,
+      "steady_fps": 108.48
+    },
+    {
+      "scene": "sear_steak",
+      "archive": "sear-steak-300.tgz",
+      "sha256": "09230346e86976f92ea8181fc5710484c21eaf4c473ac18a3dd04a28e539d3fc",
+      "size_bytes": 26015914,
+      "frames": 300,
+      "results_json_count": 300,
+      "run_mode": "4-way concurrent",
+      "all": {
+        "PSNR": 34.214191602071125,
+        "SSIM": 0.9653698186079661,
+        "LPIPS": 0.12462003087004025,
+        "logged_size_MiB": 0.08150666666666667,
+        "bitstream_file_bytes": 35231.67
+      },
+      "I": {
+        "PSNR": 34.04291915893555,
+        "SSIM": 0.9655624628067017,
+        "LPIPS": 0.12120673060417175,
+        "logged_size_MiB": 1.9061,
+        "bitstream_file_bytes": 2452676
+      },
+      "P": {
+        "PSNR": 34.214764419606695,
+        "SSIM": 0.9653691743129871,
+        "LPIPS": 0.12463144658999299,
+        "logged_size_MiB": 0.07540434782608696,
+        "bitstream_file_bytes": 27146.571906354515
+      },
+      "steady_enc_s": 0.2538,
+      "steady_dec_s": 0.2508,
+      "steady_train_s": 35.27,
+      "steady_train_mins": 0.5878,
+      "steady_fps": 70.22
+    },
+    {
+      "scene": "cook_spinach",
+      "archive": "cook-spinach-300.tgz",
+      "sha256": "9c365e42c2c9f1caa1e2e03b1fc08f04c627b09a0d4d7cf560f99bdfb5ebedba",
+      "size_bytes": 29168687,
+      "frames": 300,
+      "results_json_count": 300,
+      "run_mode": "4-way concurrent",
+      "all": {
+        "PSNR": 33.268333994547525,
+        "SSIM": 0.9569507032632828,
+        "LPIPS": 0.13832996070384979,
+        "logged_size_MiB": 0.08955666666666666,
+        "bitstream_file_bytes": 44171.38333333333
+      },
+      "I": {
+        "PSNR": 33.65111541748047,
+        "SSIM": 0.9585683941841125,
+        "LPIPS": 0.1293896585702896,
+        "logged_size_MiB": 2.5271,
+        "bitstream_file_bytes": 3253424
+      },
+      "P": {
+        "PSNR": 33.26705378911966,
+        "SSIM": 0.9569452929257549,
+        "LPIPS": 0.13835986137988177,
+        "logged_size_MiB": 0.08140434782608695,
+        "bitstream_file_bytes": 33438.09698996656
+      },
+      "steady_enc_s": 0.4637,
+      "steady_dec_s": 0.5006,
+      "steady_train_s": 38.88,
+      "steady_train_mins": 0.648,
+      "steady_fps": 52.91
+    },
+    {
+      "scene": "cut_roasted_beef",
+      "archive": "cut-roasted-beef-300.tgz",
+      "sha256": "4b29d661ccf9e9ae2130c078cf5832d3669a2620699291fc916f926ed758bb41",
+      "size_bytes": 29648691,
+      "frames": 300,
+      "results_json_count": 300,
+      "run_mode": "4-way concurrent",
+      "all": {
+        "PSNR": 33.257576649983726,
+        "SSIM": 0.9552327130238215,
+        "LPIPS": 0.13519884310662747,
+        "logged_size_MiB": 0.09100466666666666,
+        "bitstream_file_bytes": 45394.38333333333
+      },
+      "I": {
+        "PSNR": 33.10893630981445,
+        "SSIM": 0.9605481028556824,
+        "LPIPS": 0.1276928037405014,
+        "logged_size_MiB": 2.2172,
+        "bitstream_file_bytes": 2839588
+      },
+      "P": {
+        "PSNR": 33.258073774867235,
+        "SSIM": 0.9552149358003036,
+        "LPIPS": 0.1352239469172165,
+        "logged_size_MiB": 0.08389364548494983,
+        "bitstream_file_bytes": 36049.25418060201
+      },
+      "steady_enc_s": 0.4867,
+      "steady_dec_s": 0.4705,
+      "steady_train_s": 36.58,
+      "steady_train_mins": 0.6097,
+      "steady_fps": 61.1
+    },
+    {
+      "scene": "flame_salmon_1",
+      "archive": "flame-salmon-1-300.tgz",
+      "sha256": "1d85441098fcaacd5703fcd5f7333ee38fe9b0e0b0265aebc5b15c3e8af70fc5",
+      "size_bytes": 36296505,
+      "frames": 300,
+      "results_json_count": 300,
+      "run_mode": "4-way concurrent",
+      "all": {
+        "PSNR": 28.73066219965617,
+        "SSIM": 0.9308092147111893,
+        "LPIPS": 0.1356457305451234,
+        "logged_size_MiB": 0.100466,
+        "bitstream_file_bytes": 56559.12666666666
+      },
+      "I": {
+        "PSNR": 28.602602005004883,
+        "SSIM": 0.9295726418495178,
+        "LPIPS": 0.13587269186973572,
+        "logged_size_MiB": 3.4448,
+        "bitstream_file_bytes": 4499975
+      },
+      "P": {
+        "PSNR": 28.731090494621558,
+        "SSIM": 0.9308133504063788,
+        "LPIPS": 0.13564497147714813,
+        "logged_size_MiB": 0.0892809364548495,
+        "bitstream_file_bytes": 41698.20401337792
+      },
+      "steady_enc_s": 0.4521,
+      "steady_dec_s": 0.3832,
+      "steady_train_s": 34.77,
+      "steady_train_mins": 0.5795,
+      "steady_fps": 61.01
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.log
+!results/calibration-logs/*.log
+outputs/
+raw/
+scratch/
+.venv/
+env/
